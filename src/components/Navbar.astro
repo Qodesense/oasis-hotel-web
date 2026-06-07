@@ -1,0 +1,49 @@
+---
+// Navbar
+import { Astronav, MenuItems, MenuIcon, OpenIcon, CloseIcon } from 'astro-navbar';
+---
+
+<header class="fixed top-0 left-0 w-full z-50 bg-main border-b border-white/10 px-6 py-5">
+  <Astronav closeOnClick>
+    <div class="flex flex-col lg:flex-row justify-between items-center w-full max-w-7xl mx-auto">
+      
+      <div class="flex w-full lg:w-auto justify-between items-center relative z-50">
+        <a href="/" class="font-serif text-xl tracking-widest text-accent">OASIS RESORT</a>
+        
+        <div class="block lg:hidden">
+          <MenuIcon class="w-6 h-6 text-white cursor-pointer focus:outline-none flex items-center justify-center">
+            <OpenIcon>
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+              </svg>
+            </OpenIcon>
+            <CloseIcon>
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </CloseIcon>
+          </MenuIcon>
+        </div>
+      </div>
+
+      <MenuItems class="hidden lg:flex w-full lg:w-auto items-center justify-between lg:justify-end gap-8 mt-4 lg:mt-0">
+        <nav class="flex flex-col lg:flex-row gap-6 lg:gap-8 text-sm lg:text-xs uppercase tracking-[0.2em] lg:tracking-widest font-medium my-8 lg:my-0 items-center">
+          <a href="#about" class="text-zinc-300 hover:text-accent transition-colors">Our Story</a>
+          <a href="#rooms" class="text-zinc-300 hover:text-accent transition-colors">Suites</a>
+          <a href="#amenities" class="text-zinc-300 hover:text-accent transition-colors">Amenities</a>
+          
+          <a href="#booking" class="sm:hidden bg-accent text-main px-8 py-3 text-xs font-bold uppercase tracking-widest mt-4 w-full text-center">
+            Book Your Stay
+          </a>
+        </nav>
+      </MenuItems>
+
+      <div class="hidden sm:inline-block lg:flex items-center relative z-50">
+        <a href="#booking" class="bg-accent text-main px-5 py-2 text-xs font-bold uppercase tracking-widest hover:bg-white transition-colors">
+          Book Your Stay
+        </a>
+      </div>
+
+    </div>
+  </Astronav>
+</header>

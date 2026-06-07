@@ -1,0 +1,29 @@
+---
+import MainLayout from '../layouts/Layout.astro';
+import Hero from '../sections/Hero.astro';
+import BookingBox from '../components/Booking.jsx';
+import About from '../sections/About.astro';
+import AmenitiesGallery from '../sections/AmenitiesGallery.astro';
+import RoomShowcase from '../sections/RoomShowcase.astro';
+---
+
+<MainLayout title="Oasis Resort | Luxury 5-Star Hotel">
+	
+	<!-- Hero Section -->
+	<Hero />
+
+	<!-- Booking Box -->
+	<section class="max-w-6xl mx-auto px-6 -mt-12 relative z-30">
+		<BookingBox client:load />
+	</section>
+
+	<!-- About Section -->
+	<About />
+
+	<!-- Rooms Showcase Section -->
+	<RoomShowcase />
+
+	<!-- Gallery Section for Amenities -->
+	<AmenitiesGallery />
+
+</MainLayout>

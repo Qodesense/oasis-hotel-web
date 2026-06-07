@@ -1,0 +1,24 @@
+---
+// src/components/RoomShowcase.astro
+import RoomCard from '../components/RoomCard.astro';
+import { featuredRooms } from '../data/rooms';
+---
+<section id="rooms" class="py-24 px-6 lg:px-16 max-w-7xl mx-auto">
+    <div class="mb-16">
+        <span class="text-xs uppercase tracking-[0.3em] text-accent block mb-2 font-semibold">Explore Our Spaces</span>
+        <h2 class="font-serif text-3xl md:text-5xl text-white font-light leading-tight">Suites with a Coastal View</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        {featuredRooms.map(room => (
+            <RoomCard 
+                name={room.name}
+                size={room.size}
+                view={room.view}
+                price={room.price}
+                description={room.description}
+                image={room.image}
+            />
+        ))}
+    </div>
+</section>

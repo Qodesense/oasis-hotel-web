@@ -1,0 +1,29 @@
+---
+interface Props {
+	name: string;
+	size: string;
+	view: string;
+	price: string;
+	image: string;
+	description: string;
+}
+
+const { name, size, view, price, image, description } = Astro.props;
+---
+
+<div class="border border-white/10 bg-card">
+	<div class="overflow-hidden aspect-[16/10]">
+		<img src={image} alt={name} class="w-full h-full object-cover" />
+	</div>
+	<div class="p-6">
+		<div class="flex justify-between items-baseline mb-2">
+			<h3 class="font-serif text-2xl text-accent font-light">{name}</h3>
+			<span class="text-sm font-semibold text-accent">{price} / night</span>
+		</div>
+		<p class="text-xs text-zinc-500 uppercase tracking-wider mb-4">{size} &bull; {view}</p>
+		<p class="text-sm text-zinc-400 font-light leading-relaxed mb-6">{description}</p>
+		<a href="#booking" class="inline-block text-xs uppercase font-semibold tracking-wider text-accent border-b border-accent/30 pb-0.5 hover:text-white hover:border-white transition-colors">
+			Choose This Suite
+		</a>
+	</div>
+</div>
